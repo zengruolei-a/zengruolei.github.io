@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ruolei Zeng - Ph.D. student in Computer Science at the University of Minnesota. Research in spatial AI, knowledge-guided machine learning, graph ML, and geospatial carbon modeling." />
+  <title>Ruolei Zeng</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav">
+      <a class="brand" href="#top">Ruolei Zeng</a>
+      <div class="nav-links">
+        <a href="#research">Research</a>
+        <a href="#publications">Publications</a>
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section">
+      <div class="hero-text">
+        <p class="eyebrow">Spatial AI · Knowledge-Guided ML · Geospatial Carbon Modeling</p>
+        <h1>Ruolei Zeng</h1>
+        <h2>Ph.D. Student in Computer Science, University of Minnesota–Twin Cities</h2>
+        <p class="summary">
+          I am a Ph.D. student in Computer Science at the University of Minnesota–Twin Cities,
+          advised by Prof. Shashi Shekhar and working with the Spatial Computing Research Group.
+          My research focuses on spatial and graph machine learning, knowledge-guided ML,
+          transfer learning, local calibration, and large-scale geospatial data pipelines for
+          climate and agriculture applications.
+        </p>
+
+        <div class="button-row">
+          <a class="button primary" href="mailto:zeng0208@umn.edu">Email</a>
+          <a class="button" href="https://scholar.google.com/citations?hl=en&user=zO5fVsgAAAAJ" target="_blank" rel="noopener">Google Scholar</a>
+          <a class="button" href="https://www.linkedin.com/in/ruolei-zeng-459a1216a" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="button" href="https://openreview.net/profile?id=~Ruolei_Zeng1" target="_blank" rel="noopener">OpenReview</a>
+          <a class="button" href="https://github.com/zeng0208" target="_blank" rel="noopener">GitHub</a>
+          <!-- Optional: upload your CV PDF and rename it to Ruolei_Zeng_CV.pdf, then uncomment this line. -->
+          <!-- <a class="button" href="Ruolei_Zeng_CV.pdf" target="_blank" rel="noopener">CV</a> -->
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="avatar">RZ</div>
+        <p><strong>Current role</strong><br />Ph.D. Research Assistant</p>
+        <p><strong>Group</strong><br />Spatial Computing Research Group</p>
+        <p><strong>Institution</strong><br />University of Minnesota–Twin Cities</p>
+        <p><strong>Email</strong><br /><a href="mailto:zeng0208@umn.edu">zeng0208@umn.edu</a></p>
+      </aside>
+    </section>
+
+    <section id="research" class="section">
+      <h2>Research Interests</h2>
+      <div class="grid three">
+        <article class="card">
+          <h3>Spatial and Graph ML</h3>
+          <p>Learning over spatial units, regions, hillslopes, and graph-structured geospatial systems under distribution shift.</p>
+        </article>
+        <article class="card">
+          <h3>Knowledge-Guided ML</h3>
+          <p>Integrating process knowledge, physical constraints, and neural models for scientific prediction tasks.</p>
+        </article>
+        <article class="card">
+          <h3>Geospatial Carbon Modeling</h3>
+          <p>Large-scale modeling of agroecosystem carbon fluxes, soil carbon redistribution, and climate-agriculture interactions.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="publications" class="section">
+      <h2>Selected Publications</h2>
+      <div class="list">
+        <article class="pub">
+          <h3>DNA Promoter Task-Oriented Dictionary Mining and Predictive Modeling</h3>
+          <p><strong>Ruolei Zeng</strong>, Jiaxin Li, Zihan Li, Qingzhe Zhang. <em>Scientific Reports</em>, 15(1), 153, 2025.</p>
+        </article>
+
+        <article class="pub">
+          <h3>Crossformer-Based Model for Predicting and Interpreting Soil Carbon under Climatic and Agricultural Conditions</h3>
+          <p><strong>Ruolei Zeng</strong>, Jiaxin Li, Zihan Li, Qingzhe Zhang. <em>Agriculture</em>, 15(9), 958, 2025.</p>
+        </article>
+
+        <article class="pub">
+          <h3>Towards Fine-Tuning-Based Site Calibration for Knowledge-Guided Machine Learning</h3>
+          <p><strong>Ruolei Zeng</strong>, Arun Sharma, Shuai An, Mingzhou Yang, Shengya Zhang, Licheng Liu, David Mulla, Shashi Shekhar. AI2ASE / AAAI Workshop, 2025.</p>
+        </article>
+
+        <article class="pub">
+          <h3>Spatial-Variability Aware Knowledge-Guided Machine Learning: Preliminary Results</h3>
+          <p><strong>Ruolei Zeng</strong>, Arun Sharma, Mingzhou Yang, Anirudh Ganesh, Rishabh Agarwal, Shashi Shekhar. ACM SIGSPATIAL, 2024.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Selected Projects</h2>
+      <div class="grid two">
+        <article class="card">
+          <h3>GeoLEC: Lightweight Local Error Correction</h3>
+          <p>
+            A local calibration framework for geospatial carbon prediction. The idea is to preserve globally learned
+            carbon-cycle structure while correcting location-specific residual errors with lightweight adapters.
+          </p>
+          <p class="tags">transfer learning · local calibration · geospatial ML</p>
+        </article>
+
+        <article class="card">
+          <h3>DEP/WEPP Emulator for Soil Carbon Redistribution</h3>
+          <p>
+            Graph and spatial ML pipelines for hillslope-scale soil carbon redistribution, using large-scale annual
+            records, hillslope nodes, holdout benchmarks, calibration, and tail-error analysis.
+          </p>
+          <p class="tags">GNN · emulator · soil carbon · spatial holdout</p>
+        </article>
+
+        <article class="card">
+          <h3>Spatial-KGML / FTBSC-KGML</h3>
+          <p>
+            A global-pretraining to local fine-tuning framework for knowledge-guided machine learning under spatial
+            distribution shift.
+          </p>
+          <p class="tags">KGML · fine-tuning · distribution shift</p>
+        </article>
+
+        <article class="card">
+          <h3>Geospatial Data Engineering Pipelines</h3>
+          <p>
+            Multi-source workflows for DayCent, NLDAS-2, gSSURGO, OpenLandMap, WoSIS, DEP, and experiment tracking
+            on HPC/Slurm systems.
+          </p>
+          <p class="tags">Python · PyTorch · ETL · HPC</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article>
+          <div class="time">2024 – Present</div>
+          <div>
+            <h3>Ph.D. Research Assistant, Spatial Computing Group</h3>
+            <p>University of Minnesota–Twin Cities. Research in spatial/graph ML, KGML, transfer learning, and geospatial carbon modeling.</p>
+          </div>
+        </article>
+
+        <article>
+          <div class="time">2021 – 2023</div>
+          <div>
+            <h3>Teaching Assistant</h3>
+            <p>Led labs, office hours, and grading for systems, discrete math, databases, and spatial computing courses.</p>
+          </div>
+        </article>
+
+        <article>
+          <div class="time">2020 – 2021</div>
+          <div>
+            <h3>Informatics Intern, Predicine Corporation</h3>
+            <p>Implemented an SQLite-backed information retrieval and data-query tool for genomic testing data.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <h2>Skills</h2>
+      <p class="skills">
+        Python · C++ · Java · SQL · PyTorch · scikit-learn · Graph Neural Networks · Transfer Learning · Time-Series Models ·
+        Knowledge-Guided ML · LLM/RAG · Git · Linux · SQLite/PostgreSQL · Geospatial Data Pipelines · HPC/Slurm
+      </p>
+    </section>
+
+    <section id="contact" class="section contact">
+      <h2>Contact</h2>
+      <p>
+        I am interested in research internships and collaborations in spatial AI, scientific machine learning,
+        geospatial foundation models, and climate/agriculture AI.
+      </p>
+      <p>
+        Email: <a href="mailto:zeng0208@umn.edu">zeng0208@umn.edu</a>
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Ruolei Zeng. Built with GitHub Pages.</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
